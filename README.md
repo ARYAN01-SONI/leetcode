@@ -7,11 +7,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0344-reverse-string](https://github.com/ARYAN01-SONI/leetcode/tree/master/0344-reverse-string) |
+| [0345-reverse-vowels-of-a-string](https://github.com/ARYAN01-SONI/leetcode/tree/master/0345-reverse-vowels-of-a-string) |
 | [0557-reverse-words-in-a-string-iii](https://github.com/ARYAN01-SONI/leetcode/tree/master/0557-reverse-words-in-a-string-iii) |
 ## String
 |  |
 | ------- |
 | [0344-reverse-string](https://github.com/ARYAN01-SONI/leetcode/tree/master/0344-reverse-string) |
+| [0345-reverse-vowels-of-a-string](https://github.com/ARYAN01-SONI/leetcode/tree/master/0345-reverse-vowels-of-a-string) |
 | [0383-ransom-note](https://github.com/ARYAN01-SONI/leetcode/tree/master/0383-ransom-note) |
 | [0557-reverse-words-in-a-string-iii](https://github.com/ARYAN01-SONI/leetcode/tree/master/0557-reverse-words-in-a-string-iii) |
 ## Hash Table
