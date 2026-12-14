@@ -22,4 +22,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0383-ransom-note](https://github.com/ARYAN01-SONI/leetcode/tree/master/0383-ransom-note) |
+## Math
+|  |
+| ------- |
+| [0069-sqrtx](https://github.com/ARYAN01-SONI/leetcode/tree/master/0069-sqrtx) |
+## Binary Search
+|  |
+| ------- |
+| [0069-sqrtx](https://github.com/ARYAN01-SONI/leetcode/tree/master/0069-sqrtx) |
+## Newton's Method
+|  |
+| ------- |
+| [0069-sqrtx](https://github.com/ARYAN01-SONI/leetcode/tree/master/0069-sqrtx) |
 <!---LeetCode Topics End-->
