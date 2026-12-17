@@ -59,6 +59,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0042-trapping-rain-water](https://github.com/ARYAN01-SONI/leetcode/tree/master/0042-trapping-rain-water) |
 | [0136-single-number](https://github.com/ARYAN01-SONI/leetcode/tree/master/0136-single-number) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/ARYAN01-SONI/leetcode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0238-product-of-array-except-self](https://github.com/ARYAN01-SONI/leetcode/tree/master/0238-product-of-array-except-self) |
 | [0283-move-zeroes](https://github.com/ARYAN01-SONI/leetcode/tree/master/0283-move-zeroes) |
 | [0977-squares-of-a-sorted-array](https://github.com/ARYAN01-SONI/leetcode/tree/master/0977-squares-of-a-sorted-array) |
 ## Bit Manipulation
@@ -99,4 +100,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0042-trapping-rain-water](https://github.com/ARYAN01-SONI/leetcode/tree/master/0042-trapping-rain-water) |
+## Prefix Sum
+|  |
+| ------- |
+| [0238-product-of-array-except-self](https://github.com/ARYAN01-SONI/leetcode/tree/master/0238-product-of-array-except-self) |
 <!---LeetCode Topics End-->
