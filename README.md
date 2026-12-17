@@ -58,4 +58,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0231-power-of-two](https://github.com/ARYAN01-SONI/leetcode/tree/master/0231-power-of-two) |
 | [0342-power-of-four](https://github.com/ARYAN01-SONI/leetcode/tree/master/0342-power-of-four) |
+## Linked List
+|  |
+| ------- |
+| [0083-remove-duplicates-from-sorted-list](https://github.com/ARYAN01-SONI/leetcode/tree/master/0083-remove-duplicates-from-sorted-list) |
 <!---LeetCode Topics End-->
