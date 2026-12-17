@@ -5,7 +5,7 @@ class Solution {
         int leftmax=0;
         int rightmax=0;
         int water=0;
-        while(left < right){
+        while(left<right){
             if(height[left]<height[right]){
                 if(height[left]>=leftmax){
                     leftmax=height[left];
@@ -15,7 +15,7 @@ class Solution {
                 }
                 left++;
             }
-            else {
+            else{
                 if(height[right]>rightmax){
                     rightmax=height[right];
                 }
@@ -25,7 +25,7 @@ class Solution {
                 right--;
             }
         }
-        return water;
         
+        return water;
     }
 }
