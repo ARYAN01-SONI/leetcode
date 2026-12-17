@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0016-3sum-closest](https://github.com/ARYAN01-SONI/leetcode/tree/master/0016-3sum-closest) |
 | [0018-4sum](https://github.com/ARYAN01-SONI/leetcode/tree/master/0018-4sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/ARYAN01-SONI/leetcode/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0042-trapping-rain-water](https://github.com/ARYAN01-SONI/leetcode/tree/master/0042-trapping-rain-water) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/ARYAN01-SONI/leetcode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0283-move-zeroes](https://github.com/ARYAN01-SONI/leetcode/tree/master/0283-move-zeroes) |
 | [0344-reverse-string](https://github.com/ARYAN01-SONI/leetcode/tree/master/0344-reverse-string) |
@@ -55,6 +56,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0016-3sum-closest](https://github.com/ARYAN01-SONI/leetcode/tree/master/0016-3sum-closest) |
 | [0018-4sum](https://github.com/ARYAN01-SONI/leetcode/tree/master/0018-4sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/ARYAN01-SONI/leetcode/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0042-trapping-rain-water](https://github.com/ARYAN01-SONI/leetcode/tree/master/0042-trapping-rain-water) |
 | [0136-single-number](https://github.com/ARYAN01-SONI/leetcode/tree/master/0136-single-number) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/ARYAN01-SONI/leetcode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0283-move-zeroes](https://github.com/ARYAN01-SONI/leetcode/tree/master/0283-move-zeroes) |
@@ -85,4 +87,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0016-3sum-closest](https://github.com/ARYAN01-SONI/leetcode/tree/master/0016-3sum-closest) |
 | [0018-4sum](https://github.com/ARYAN01-SONI/leetcode/tree/master/0018-4sum) |
 | [0977-squares-of-a-sorted-array](https://github.com/ARYAN01-SONI/leetcode/tree/master/0977-squares-of-a-sorted-array) |
+## Dynamic Programming
+|  |
+| ------- |
+| [0042-trapping-rain-water](https://github.com/ARYAN01-SONI/leetcode/tree/master/0042-trapping-rain-water) |
+## Stack
+|  |
+| ------- |
+| [0042-trapping-rain-water](https://github.com/ARYAN01-SONI/leetcode/tree/master/0042-trapping-rain-water) |
+## Monotonic Stack
+|  |
+| ------- |
+| [0042-trapping-rain-water](https://github.com/ARYAN01-SONI/leetcode/tree/master/0042-trapping-rain-water) |
 <!---LeetCode Topics End-->
