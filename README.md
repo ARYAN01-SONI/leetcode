@@ -25,12 +25,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0345-reverse-vowels-of-a-string](https://github.com/ARYAN01-SONI/leetcode/tree/master/0345-reverse-vowels-of-a-string) |
 | [0383-ransom-note](https://github.com/ARYAN01-SONI/leetcode/tree/master/0383-ransom-note) |
 | [0387-first-unique-character-in-a-string](https://github.com/ARYAN01-SONI/leetcode/tree/master/0387-first-unique-character-in-a-string) |
+| [0389-find-the-difference](https://github.com/ARYAN01-SONI/leetcode/tree/master/0389-find-the-difference) |
 | [0557-reverse-words-in-a-string-iii](https://github.com/ARYAN01-SONI/leetcode/tree/master/0557-reverse-words-in-a-string-iii) |
 ## Hash Table
 |  |
 | ------- |
 | [0383-ransom-note](https://github.com/ARYAN01-SONI/leetcode/tree/master/0383-ransom-note) |
 | [0387-first-unique-character-in-a-string](https://github.com/ARYAN01-SONI/leetcode/tree/master/0387-first-unique-character-in-a-string) |
+| [0389-find-the-difference](https://github.com/ARYAN01-SONI/leetcode/tree/master/0389-find-the-difference) |
 | [0454-4sum-ii](https://github.com/ARYAN01-SONI/leetcode/tree/master/0454-4sum-ii) |
 ## Counting
 |  |
@@ -74,6 +76,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0136-single-number](https://github.com/ARYAN01-SONI/leetcode/tree/master/0136-single-number) |
 | [0231-power-of-two](https://github.com/ARYAN01-SONI/leetcode/tree/master/0231-power-of-two) |
 | [0342-power-of-four](https://github.com/ARYAN01-SONI/leetcode/tree/master/0342-power-of-four) |
+| [0389-find-the-difference](https://github.com/ARYAN01-SONI/leetcode/tree/master/0389-find-the-difference) |
 ## Recursion
 |  |
 | ------- |
@@ -93,6 +96,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0015-3sum](https://github.com/ARYAN01-SONI/leetcode/tree/master/0015-3sum) |
 | [0016-3sum-closest](https://github.com/ARYAN01-SONI/leetcode/tree/master/0016-3sum-closest) |
 | [0018-4sum](https://github.com/ARYAN01-SONI/leetcode/tree/master/0018-4sum) |
+| [0389-find-the-difference](https://github.com/ARYAN01-SONI/leetcode/tree/master/0389-find-the-difference) |
 | [0977-squares-of-a-sorted-array](https://github.com/ARYAN01-SONI/leetcode/tree/master/0977-squares-of-a-sorted-array) |
 ## Dynamic Programming
 |  |
