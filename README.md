@@ -30,6 +30,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/ARYAN01-SONI/leetcode/tree/master/0001-two-sum) |
 | [0383-ransom-note](https://github.com/ARYAN01-SONI/leetcode/tree/master/0383-ransom-note) |
 | [0387-first-unique-character-in-a-string](https://github.com/ARYAN01-SONI/leetcode/tree/master/0387-first-unique-character-in-a-string) |
 | [0389-find-the-difference](https://github.com/ARYAN01-SONI/leetcode/tree/master/0389-find-the-difference) |
@@ -61,6 +62,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/ARYAN01-SONI/leetcode/tree/master/0001-two-sum) |
 | [0011-container-with-most-water](https://github.com/ARYAN01-SONI/leetcode/tree/master/0011-container-with-most-water) |
 | [0015-3sum](https://github.com/ARYAN01-SONI/leetcode/tree/master/0015-3sum) |
 | [0016-3sum-closest](https://github.com/ARYAN01-SONI/leetcode/tree/master/0016-3sum-closest) |
