@@ -74,6 +74,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0283-move-zeroes](https://github.com/ARYAN01-SONI/leetcode/tree/master/0283-move-zeroes) |
 | [0303-range-sum-query-immutable](https://github.com/ARYAN01-SONI/leetcode/tree/master/0303-range-sum-query-immutable) |
 | [0454-4sum-ii](https://github.com/ARYAN01-SONI/leetcode/tree/master/0454-4sum-ii) |
+| [0485-max-consecutive-ones](https://github.com/ARYAN01-SONI/leetcode/tree/master/0485-max-consecutive-ones) |
 | [0525-contiguous-array](https://github.com/ARYAN01-SONI/leetcode/tree/master/0525-contiguous-array) |
 | [0560-subarray-sum-equals-k](https://github.com/ARYAN01-SONI/leetcode/tree/master/0560-subarray-sum-equals-k) |
 | [0724-find-pivot-index](https://github.com/ARYAN01-SONI/leetcode/tree/master/0724-find-pivot-index) |
