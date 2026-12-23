@@ -85,6 +85,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0485-max-consecutive-ones](https://github.com/ARYAN01-SONI/leetcode/tree/master/0485-max-consecutive-ones) |
 | [0525-contiguous-array](https://github.com/ARYAN01-SONI/leetcode/tree/master/0525-contiguous-array) |
 | [0560-subarray-sum-equals-k](https://github.com/ARYAN01-SONI/leetcode/tree/master/0560-subarray-sum-equals-k) |
+| [0622-design-circular-queue](https://github.com/ARYAN01-SONI/leetcode/tree/master/0622-design-circular-queue) |
 | [0724-find-pivot-index](https://github.com/ARYAN01-SONI/leetcode/tree/master/0724-find-pivot-index) |
 | [0930-binary-subarrays-with-sum](https://github.com/ARYAN01-SONI/leetcode/tree/master/0930-binary-subarrays-with-sum) |
 | [0977-squares-of-a-sorted-array](https://github.com/ARYAN01-SONI/leetcode/tree/master/0977-squares-of-a-sorted-array) |
@@ -108,6 +109,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0083-remove-duplicates-from-sorted-list](https://github.com/ARYAN01-SONI/leetcode/tree/master/0083-remove-duplicates-from-sorted-list) |
+| [0622-design-circular-queue](https://github.com/ARYAN01-SONI/leetcode/tree/master/0622-design-circular-queue) |
 ## Greedy
 |  |
 | ------- |
@@ -155,11 +157,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0387-first-unique-character-in-a-string](https://github.com/ARYAN01-SONI/leetcode/tree/master/0387-first-unique-character-in-a-string) |
+| [0622-design-circular-queue](https://github.com/ARYAN01-SONI/leetcode/tree/master/0622-design-circular-queue) |
 ## Design
 |  |
 | ------- |
 | [0303-range-sum-query-immutable](https://github.com/ARYAN01-SONI/leetcode/tree/master/0303-range-sum-query-immutable) |
 | [0304-range-sum-query-2d-immutable](https://github.com/ARYAN01-SONI/leetcode/tree/master/0304-range-sum-query-2d-immutable) |
+| [0622-design-circular-queue](https://github.com/ARYAN01-SONI/leetcode/tree/master/0622-design-circular-queue) |
 ## Sliding Window
 |  |
 | ------- |
